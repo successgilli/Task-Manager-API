@@ -1,0 +1,3 @@
+- Study `pyproject.toml` and apply to codebase
+- Check project [uv](https://github.com/astral-sh/uv) and see how we can switch if needed
+- 
