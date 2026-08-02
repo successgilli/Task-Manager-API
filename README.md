@@ -1,5 +1,8 @@
 # Task Manager API
 
+## Important links
+- Swagger docs -> http://127.0.0.1:5000/docs
+
 ## Goal
 
 Build a REST API using Flask that demonstrates:
